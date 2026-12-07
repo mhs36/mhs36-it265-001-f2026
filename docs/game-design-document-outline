@@ -2,12 +2,12 @@
 
 >**Game Design Document Outline**
 
-*A game design document is a blueprint from which a game is to be built.  As such, every single detail necessary to build the game should be addressed.  The larger the team and the longer the design and development cycle, the more critical is the need.  For your purpose, the intent is to capture as much as possible of your design.  I want you to think big…bigger than what you are able to develop.  I also want you to be clear about what the software delivers and what the design entails.  My recommendation is that you define the ultimate game and then clarify what it is that you have developed.  If you are finding it too difficult to do that, you may produce too documents.*
+*A game design document is a blueprint from which a game is to be built.  As such, every single detail necessary to build the game should be addressed.  The larger the team and the longer the design and development cycle, the more critical is the need.  For your purpose, the intent is to capture as much as possible of your design.  I want you to think big…bigger than what you are able to develop.  I also want you to be clear about what the software delivers and what the design entails.  My recommendation is that you define the ultimate game and then clarify what it is that you have developed.  If you are finding it too difficult to do that, you may produce two documents.*
 
 ## Overview
 
 ### Game Concept
-
+Golf if it took place in rounds where the course was procedurally made via the player's direct input by placing tiles or obstacles
 ### Genre
 
 ### Target Audience
@@ -23,16 +23,14 @@ What is the basic look and feel of the game?  What is the visual style?
 ## Gameplay and Mechanics
 
 ### Gameplay
-
+The gameplay revolves around 3 main phases: the choosing phase, the placing phase, and the putting phase. In the choosing phase, the players choose 1 of the tiles or obstacles in the collection pool. After the tiles or obstacles have been collected, the players have to rush to place down the tiles or obstacles, with the positions of the tiles being dictated by whoever clicked fastest. After these two phases occur, the players then get placed on the start tile of the course and must putt their way to the end (where a hole tile is automatically placed after the last placed tile).
 #### Game progression
 
 #### Mission/challenge Structure
 
-#### Puzzle Structure
-
 #### Objectives
 
-What are the objectives of the game?
+What are the objectives of the game? The main objective is to make it to the end of the golf course with the fewest amount of strokes, similar to golf. The challenge comes from the way the course is organized and how it may be used to benefit you or be used against you by the other players.
 
 #### Play Flow
 
@@ -45,6 +43,8 @@ What are the rules to the game, both implicit and explicit.  This is the model o
 #### Physics
 
 How does the physical universe work?
+
+While the tiles and course itself will be floating in "space", the balls and some obstacles will directly be affected by physics. Some obstacles can break apart into pieces which can block paths, while others may push or pull the ball in closer to mess up trajectories.
 
 #### Movement
 
@@ -60,7 +60,7 @@ including whatever switches and buttons, are used, interacting with objects, and
 
 If there is combat or even conflict, how is this specifically modeled?
 
-#### Economy
+#### Economy - N/A
 
 What is the economy of the game? How does it work?
 
@@ -72,15 +72,13 @@ A graphical description of how each screen is related to every other and a descr
 
 What are the options and how do they affect gameplay and mechanics?
 
-Replaying and Saving.
-
-### Replay and Savings
+### Replay and Savings - N/A
 
 ### Cheats and Easter Eggs
 
 ## The Story, Setting, and Character
 
-### Story and Narrative
+### Story and Narrative - N/A
 
 Includes back story, plot elements, game progression, and cut scenes.  Cut scenes descriptions include the actors, the setting, and the storyboard or script.
 
@@ -92,17 +90,17 @@ Includes back story, plot elements, game progression, and cut scenes.  Cut scene
 
 including the general description and physical characteristics as well as how it relates to the rest of the world (what levels use it, how it connects to other areas).
 
-### Characters
+### Characters - N/A
 
 Each character should include the back story, personality, appearance, animations, abilities, relevance to the story and relationship to other characters.
 
-## Levels
+## Levels - N/A
 
-### Playing Levels
+### Playing Levels - N/A
 
 Each level should include a synopsis, the required introductory material (and how it is provided), the objectives, and the details of what happens in the level.  Depending on the game, this may include the physical description of the map, the critical path that the player needs to take, and what encounters are important or incidental.
 
-### Training level
+### Training level - N/A
 
 ## Interface
 
@@ -120,13 +118,13 @@ How does the game player control the game?   What are the specific commands?
 
 ## Artificial Intelligence
 
-### Opponent and Enemy AI
+### Opponent and Enemy AI - N/A
 
 The active opponent that plays against the game player and therefore requires strategic decision making.
 
-### Non-combat and Friendly Characters
+### Non-combat and Friendly Characters - N/A
 
-### Support AI
+### Support AI - N/A
 
 Player and Collision Detection, Path-finding.
 
@@ -135,8 +133,8 @@ Player and Collision Detection, Path-finding.
 ### Target Hardware
 
 ### Development Hardware and Software (including game engine)
-
-### Network requirements
+Unity.
+### Network requirements - N/A
 
 ## Game Art
 
